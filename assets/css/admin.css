@@ -1,0 +1,75 @@
+.cuw-settings__card {
+	max-width: 920px;
+	padding: 24px 28px;
+	margin-top: 20px;
+	border: 1px solid #dcdcde;
+	border-radius: 14px;
+	background: #ffffff;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+.cuw-settings__card .description {
+	max-width: 760px;
+}
+
+.cuw-product-panel {
+	padding: 16px;
+}
+
+.cuw-cart-description-field textarea {
+	width: 100%;
+	max-width: 720px;
+	min-height: 110px;
+	resize: vertical;
+}
+
+.cuw-cart-description-field .description {
+	display: block;
+	max-width: 720px;
+	margin-top: 8px;
+}
+
+.cuw-product-upsells {
+	max-width: 1000px;
+}
+
+.cuw-product-upsells__weight-column {
+	width: 140px;
+}
+
+.cuw-product-upsells__actions-column {
+	width: 100px;
+	text-align: right;
+}
+
+.cuw-product-upsell-row__weight input {
+	width: 100%;
+	max-width: 120px;
+}
+
+.cuw-product-upsell-row__actions {
+	text-align: right;
+}
+
+.cuw-product-upsells__footer {
+	margin: 14px 0 0;
+}
+
+.cuw-product-search {
+	min-width: 320px;
+}
+
+@media screen and (max-width: 782px) {
+	.cuw-settings__card {
+		padding: 20px;
+	}
+
+	.cuw-product-upsells__actions-column,
+	.cuw-product-upsell-row__actions {
+		text-align: left;
+	}
+
+	.cuw-product-search {
+		min-width: 0;
+	}
+}
